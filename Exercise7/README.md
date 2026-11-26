@@ -125,9 +125,9 @@ Java Swing components run on a single thread called the **Event Dispatch Thread 
 ### 1. Saving State (Background Thread Active)
 Buttons are disabled and the status bar displays `"Saving..."` while the database transaction runs on a separate thread.
 
-![Saving State](Picture/saving.png)
+![Saving State](../Picture/saving.png)
 
 ### 2. Data Loaded in Table
 Once the transaction commits, `SwingUtilities.invokeLater()` refreshes the `JTable` and re-enables the buttons.
 
-![Application Result](Picture/result.png)
+![Application Result](../Picture/result.png)
